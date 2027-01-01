@@ -237,7 +237,7 @@ async function renderDashboard(env) {
       (r) => `<tr>
         <td class="muted">${esc(shortTime(r.created_at))}</td>
         <td><span class="pill" style="color:${verdictColour(r.verdict)}">${esc(r.verdict)}</span></td>
-        <td class="num">${esc(r.info)}%</td>
+        <td class="num">${esc(r.shares.info)}%</td>
         <td class="num">${esc(r.words)}</td>
         <td class="prev">${esc(r.preview)}</td>
       </tr>`

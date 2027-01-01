@@ -11,4 +11,4 @@ enabled = true
 [[d1_databases]]
 binding = "DB"
 database_name = "mizan-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "42a2fad2-92ad-4864-8655-b9e4f88a02a5"
