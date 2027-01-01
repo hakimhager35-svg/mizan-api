@@ -1,0 +1,18 @@
+{
+  "name": "mizan-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Backend for Mizan (Content Analysis): stores Arabic content analyses and serves stats.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:create": "wrangler d1 create mizan-db",
+    "db:migrate": "wrangler d1 execute mizan-db --remote --file schema.sql",
+    "db:migrate:local": "wrangler d1 execute mizan-db --local --file schema.sql",
+    "test": "node --experimental-sqlite --test test/api.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

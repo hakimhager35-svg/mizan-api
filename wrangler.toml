@@ -1,0 +1,14 @@
+# Mizan API — Cloudflare Worker configuration.
+# No secrets live in this file. The only binding is the D1 database.
+
+name = "mizan-api"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "mizan-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
